@@ -4,7 +4,7 @@ on:
       node-version:
         description: Node.js version for both registry publish jobs
         type: string
-        default: '20'
+        default: '24.22.1'
       kambi-build-command:
         description: Build command for the Kambi Artifactory publish job
         type: string

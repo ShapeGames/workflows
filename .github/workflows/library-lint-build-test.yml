@@ -10,7 +10,7 @@ on:
     inputs:
       node-version:
         type: string
-        default: '20'
+        default: '24.22.1'
       node-versions:
         description: Optional JSON array of Node.js versions; otherwise use node-version
         type: string
