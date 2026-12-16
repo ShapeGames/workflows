@@ -60,6 +60,7 @@ jobs:
         run: pnpm install --frozen-lockfile --filter "$FILTER..."
         env:
           NPM_TOKEN: ${{ secrets.gh_packages_token }}
+          NODE_AUTH_TOKEN: ${{ secrets.gh_packages_token }}
 
       - name: Build
         run: ${{ inputs.build-command }}
