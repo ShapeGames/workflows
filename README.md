@@ -55,7 +55,7 @@ Builds and publishes the packages matched by `filter` to Kambi Artifactory, then
 | `filter` | _required_ | pnpm `--filter` selector, e.g. `./packages/engine/**` |
 | `node-version` | `24.22.1` | Node.js version |
 | `build-command` | `pnpm -r --filter "$FILTER" run build` | Command run before publishing |
-| secret `gh_packages_token` | _required_ | GitHub Packages token (`NPM_TOKEN`), used only by `pnpm install` |
+| secret `gh_packages_token` | _required_ | GitHub Packages token (`NPM_TOKEN` and `NODE_AUTH_TOKEN`), used only by `pnpm install` |
 | secret `kambi_artifactory_api_key` | _required_ | Kambi Artifactory token, used only for publish and verify |
 
 If the Kambi publish fails, re-run the failed job; do not wait for the next release.
